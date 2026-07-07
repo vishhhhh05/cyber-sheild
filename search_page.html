@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Selenium Grid Demo</title>
+    <script>
+        function showMessage() {
+            var text = document.getElementById("searchBox").value;
+            document.getElementById("result").innerHTML =
+                "You searched for: " + text;
+        }
+    </script>
+</head>
+<body>
+
+    <h2>Selenium Grid Test Page</h2>
+
+    <label>Enter Search Text:</label>
+    <input type="text" id="searchBox" placeholder="Type something">
+
+    <button onclick="showMessage()">Search</button>
+
+    <p id="result" style="color: green; font-weight: bold;"></p>
+
+</body>
+</html>
